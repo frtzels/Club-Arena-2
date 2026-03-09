@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Club Arena 2 Menu</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Club Arena 2</h1>
+<p class="subtitle">Digital Menu</p>
+
+<input type="text" id="search" placeholder="Search drinks..." onkeyup="searchMenu()">
+
+<div class="buttons">
+
+<button onclick="filterMenu('all')">All</button>
+<button onclick="filterMenu('shots')">Shots</button>
+<button onclick="filterMenu('cocktails')">Cocktails</button>
+<button onclick="filterMenu('beer')">Beer</button>
+<button onclick="filterMenu('drinks')">Drinks</button>
+
+</div>
+
+<div id="menu">
+
+<div class="item shots">Absolute Vodka <span>₱300</span></div>
+<div class="item shots">Jack Daniel <span>₱300</span></div>
+<div class="item shots">Baileys <span>₱300</span></div>
+
+<div class="item cocktails">Classic Margarita <span>₱400</span></div>
+<div class="item cocktails">White Russian <span>₱400</span></div>
+<div class="item cocktails">Gin Tonic <span>₱400</span></div>
+
+<div class="item beer">Bucket of Beers <span>₱800</span></div>
+<div class="item beer">Red Horse Stallion <span>₱200</span></div>
+<div class="item beer">San Miguel Light <span>₱200</span></div>
+
+<div class="item drinks">Coke <span>₱150</span></div>
+<div class="item drinks">Sprite <span>₱150</span></div>
+<div class="item drinks">Redbull <span>₱200</span></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
